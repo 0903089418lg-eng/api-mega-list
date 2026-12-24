@@ -11249,3 +11249,54 @@ This collection contains **11,860 ready-to-use APIs** that you can integrate dir
 </p>
 <!-- AIWITHCHRIS-BANNER-END -->
 
+## 🌟 OptimAI Network Documentation
+
+This repository contains the source code for the [OptimAI Network documentation](https://docs.optimai.network). Visit [optimai.network](https://optimai.network) to learn more about the Decentralized Data Network.
+
+### Contributing
+
+Contributions to improve the documentation are welcome:
+
+1. Fork the OptimAI Network Docs repository on GitHub.
+2. Clone your fork and create a feature branch:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/docs.git
+   cd docs
+   git checkout -b your-feature-branch
+   ```
+
+3. Make your documentation changes, then commit and push them:
+
+   ```bash
+   git add .
+   git commit -m "Describe your documentation changes"
+   git push origin your-feature-branch
+   ```
+
+4. Open a pull request from your fork's feature branch.
+
+Please follow the documentation's existing style and standards.
+
+### Running the Documentation Locally
+
+After cloning the repository, install dependencies and start the development server:
+
+```bash
+npm install
+npm start
+```
+
+Then visit [http://localhost:3000](http://localhost:3000).
+
+### Documentation Structure
+
+- `docs/`: Markdown documentation
+- `src/`: Custom React components and pages
+- `static/`: Static assets such as images
+- `docusaurus.config.js`: Docusaurus configuration
+
+### Deployment
+
+Changes merged into the `main` branch are automatically deployed to [docs.optimai.network](https://docs.optimai.network).
+
